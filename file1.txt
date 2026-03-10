@@ -1,1 +1,3 @@
 This is the first line for my demo project!
+
+Here is an addition to file 1!
